@@ -1,0 +1,4 @@
+```bash
+export GIT_AUTHOR_DATE="Thu Jan 1 00:00:00 1970 +0000"
+export GIT_COMMITTER_DATE="Thu Jan 1 00:00:00 1970 +0000"
+```
